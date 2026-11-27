@@ -1,4 +1,25 @@
-## Hi there 👋
+# Hey, I'm Adithiyaa 👋
+
+🎓 First-year Computer Science Engineering student
+
+💻 Currently learning C++, DSA and Web Development
+
+🚀 Interested in building software projects and exploring technology
+
+🌱 Working towards becoming a better problem solver and developer
+
+### Tech I'm Learning
+- C++
+- HTML
+- CSS
+- JavaScript
+
+### Goals
+- Build real-world projects
+- Participate in hackathons
+- Contribute to open-source
+
+
 
 <!--
 **adithiyaad3209-tech/adithiyaad3209-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
